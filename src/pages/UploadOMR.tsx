@@ -256,7 +256,7 @@ function UploadOMR() {
               <div className="bg-slate-700/50 rounded-lg p-4 space-y-2">
                 <div><span className="text-gray-400">Name:</span> <span className="text-white">{extractedName || result.student_name || 'N/A'}</span></div>
                 <div><span className="text-gray-400">USN:</span> <span className="text-white">{result.roll_number || 'N/A'}</span></div>
-                <div><span className="text-gray-400">Exam Date:</span> <span className="text-white">{result.exam_date || 'N/A'}</span></div>
+                
                 {result.correct_count !== undefined && (
                   <div><span className="text-gray-400">Score:</span> <span className="text-white">{result.correct_count}/{result.total_questions} ({result.percentage || '0%'})</span></div>
                 )}

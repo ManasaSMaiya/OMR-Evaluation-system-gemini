@@ -251,12 +251,7 @@ function Results() {
                         <span className="text-gray-400">Template:</span>{' '}
                         <span className="text-white">{getTemplateName(selectedSheet.template_id)}</span>
                       </div>
-                      <div>
-                        <span className="text-gray-400">Processed:</span>{' '}
-                        <span className="text-white">
-                          {new Date(selectedSheet.created_at).toLocaleString()}
-                        </span>
-                      </div>
+                      
                     </div>
                   </div>
 
